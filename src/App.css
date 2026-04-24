@@ -1,0 +1,7 @@
+/* App specific styles can be added here if needed */
+#root {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}

@@ -1,0 +1,204 @@
+/* SmartTechOrders.css */
+
+.tech-orders-page {
+    background-color: var(--tech-bg);
+    color: var(--tech-text);
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+    padding-top: 80px;
+}
+
+.tech-orders-container {
+    padding: 4rem 4%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.tech-orders-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 3rem;
+}
+
+.tech-orders-title {
+    font-size: 2.5rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.5rem;
+}
+
+.tech-orders-subtitle {
+    color: var(--tech-text-secondary);
+    font-size: 1rem;
+}
+
+.tech-orders-tabs {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 3rem;
+    border-bottom: 1px solid var(--tech-border);
+}
+
+.tech-tab-btn {
+    background: none;
+    border: none;
+    color: var(--tech-text-secondary);
+    font-size: 1.1rem;
+    padding: 1rem 0;
+    cursor: pointer;
+    font-family: inherit;
+    position: relative;
+    transition: color 0.2s;
+}
+
+.tech-tab-btn:hover {
+    color: var(--tech-text);
+}
+
+.tech-tab-btn.active {
+    color: var(--tech-text);
+    font-weight: 500;
+}
+
+.tech-tab-underline {
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background-color: var(--tech-accent);
+}
+
+.tech-tab-count {
+    margin-left: 0.5rem;
+    background: var(--tech-surface);
+    color: var(--tech-text-secondary);
+    font-size: 0.8rem;
+    padding: 0.1rem 0.5rem;
+    border-radius: 99px;
+}
+
+.tech-orders-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.tech-order-card {
+    background: var(--tech-surface);
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+}
+
+.tech-order-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--tech-border);
+    padding-bottom: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.tech-order-info-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.tech-order-label {
+    font-size: 0.85rem;
+    color: var(--tech-text-secondary);
+    margin-bottom: 0.25rem;
+}
+
+.tech-order-value {
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+.tech-order-status {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 500;
+}
+
+.tech-status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+.tech-status-dot.blue { background-color: #0066CC; }
+.tech-status-dot.green { background-color: #34C759; }
+.tech-status-dot.red { background-color: #FF3B30; }
+.tech-status-dot.orange { background-color: #FF9500; }
+
+.tech-order-items {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.tech-order-item-row {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.tech-order-item-img {
+    width: 80px;
+    height: 80px;
+    background: var(--tech-bg);
+    border-radius: 12px;
+    padding: 0.5rem;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+}
+
+.tech-order-item-details {
+    flex: 1;
+}
+
+.tech-order-item-name {
+    font-weight: 600;
+    font-size: 1.1rem;
+    margin-bottom: 0.25rem;
+}
+
+.tech-order-item-config {
+    color: var(--tech-text-secondary);
+    font-size: 0.9rem;
+}
+
+.tech-order-empty {
+    text-align: center;
+    padding: 4rem 0;
+    color: var(--tech-text-secondary);
+}
+
+.tech-order-empty h3 {
+    color: var(--tech-text);
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.tech-btn-support {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.8rem 1.5rem;
+    background: var(--tech-surface);
+    color: var(--tech-text);
+    border: 1px solid var(--tech-border);
+    border-radius: 99px;
+    font-family: inherit;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.tech-btn-support:hover {
+    background: var(--tech-bg);
+}

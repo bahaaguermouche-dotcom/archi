@@ -1,0 +1,176 @@
+/* SmartTechCheckout.css */
+
+.tech-checkout-page {
+    background-color: var(--tech-bg);
+    color: var(--tech-text);
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+    padding-top: 80px; 
+}
+
+.tech-checkout-container {
+    padding: 4rem 4%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    gap: 4rem;
+}
+
+.tech-checkout-main {
+    flex: 2;
+}
+
+.tech-checkout-sidebar {
+    flex: 1;
+    background: var(--tech-surface);
+    padding: 2.5rem;
+    border-radius: 20px;
+    height: fit-content;
+    position: sticky;
+    top: 100px;
+}
+
+.tech-checkout-title {
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin-bottom: 3rem;
+    letter-spacing: -0.02em;
+}
+
+.tech-checkout-section {
+    margin-bottom: 3rem;
+}
+
+.tech-checkout-section h2 {
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+}
+
+/* ── FORM INPUTS ── */
+.tech-form-group {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.tech-form-group.full {
+    flex-direction: column;
+}
+
+.tech-input-wrapper {
+    flex: 1;
+    position: relative;
+}
+
+.tech-input {
+    width: 100%;
+    padding: 1rem 1.2rem;
+    font-size: 1rem;
+    font-family: inherit;
+    color: var(--tech-text);
+    background-color: var(--tech-bg);
+    border: 1px solid var(--tech-border);
+    border-radius: 12px;
+    transition: all 0.2s;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.02);
+}
+
+.tech-input:focus {
+    outline: none;
+    border-color: var(--tech-accent);
+    box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.2);
+}
+
+/* ── CART ITEMS ── */
+.tech-cart-item {
+    display: flex;
+    gap: 1rem;
+    padding-bottom: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid var(--tech-border);
+}
+
+.tech-item-img {
+    width: 80px;
+    height: 80px;
+    background: var(--tech-bg);
+    border-radius: 12px;
+    padding: 0.5rem;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+}
+
+.tech-item-details {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.tech-item-name {
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.tech-item-config {
+    color: var(--tech-text-secondary);
+    font-size: 0.85rem;
+    margin-top: 0.2rem;
+}
+
+.tech-item-price {
+    font-weight: 500;
+}
+
+/* ── TOTALS ── */
+.tech-totals-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    color: var(--tech-text-secondary);
+}
+
+.tech-totals-row.grand-total {
+    color: var(--tech-text);
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--tech-border);
+}
+
+.tech-submit-btn {
+    width: 100%;
+    padding: 1.2rem;
+    margin-top: 2rem;
+    background-color: var(--tech-accent);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    font-family: inherit;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.tech-submit-btn:disabled {
+    background-color: var(--tech-surface-alt);
+    color: var(--tech-text-secondary);
+    cursor: not-allowed;
+}
+
+.tech-submit-btn:not(:disabled):hover {
+    background-color: var(--tech-accent-hover);
+    transform: scale(1.02);
+}
+
+@media (max-width: 900px) {
+    .tech-checkout-container {
+        flex-direction: column;
+    }
+    .tech-checkout-sidebar {
+        position: static;
+    }
+}

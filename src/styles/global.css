@@ -1,0 +1,193 @@
+@import './reset.css';
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Plus+Jakarta+Sans:wght@300;400;700&family=JetBrains+Mono&display=swap');
+
+:root {
+  /* Default / Portal Selection Theme */
+  --bg-primary: #0a0a0a;
+  --bg-secondary: #141414;
+  --text-primary: #ffffff;
+  --text-secondary: #a0a0a0;
+  --accent: #135bec;
+  --accent-glow: rgba(19, 91, 236, 0.3);
+  --border-color: rgba(255, 255, 255, 0.1);
+  --font-main: 'Inter', sans-serif;
+  --font-title: 'Plus Jakarta Sans', sans-serif;
+  --border-radius: 12px;
+  --transition-speed: 0.4s;
+}
+
+[data-theme='fashion-women'] {
+  --bg-primary: #0f0505;
+  --bg-secondary: #1a0a0a;
+  --text-primary: #ffffff;
+  --text-secondary: #d1b8b8;
+  --accent: #e91e63;
+  --accent-glow: rgba(233, 30, 99, 0.2);
+  --border-color: #3d1a1a;
+  --font-main: 'Inter', sans-serif;
+  --font-title: 'Playfair Display', serif; /* Sera importé si nécessaire */
+}
+
+[data-theme='smart-tech'] {
+  --bg-primary: #000808;
+  --bg-secondary: #001212;
+  --text-primary: #00ffff;
+  --text-secondary: #008f8f;
+  --accent: #00e5ff;
+  --accent-glow: rgba(0, 229, 255, 0.4);
+  --border-color: #003a3a;
+  --font-main: 'JetBrains Mono', monospace;
+  --font-title: 'JetBrains Mono', monospace;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-main);
+  line-height: 1.6;
+  overflow-x: hidden;
+  transition: background-color var(--transition-speed) ease, color var(--transition-speed) ease;
+}
+
+h1, h2, h3, h4, .font-title {
+  font-family: var(--font-title);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+}
+
+/* Shared Fashion Header */
+.fashion-header {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 1.5rem 4rem;
+  background-color: transparent;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+}
+
+.header-nav-links {
+  display: flex;
+  list-style: none;
+  gap: 4rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.2rem;
+}
+
+.header-nav-links li {
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #888;
+  text-transform: uppercase;
+}
+
+.header-nav-links li:hover,
+.header-nav-links li.active {
+  color: #fff;
+}
+
+.dark .header-nav-links li:hover,
+.dark .header-nav-links li.active {
+    color: var(--men-white, #ffffff);
+}
+
+.header-logo {
+  font-size: 1.6rem;
+  font-weight: 800;
+  letter-spacing: 0.1rem;
+  cursor: pointer;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: #fff;
+}
+
+.header-logo span {
+  color: var(--men-gold, #c9a96e);
+  font-weight: 400;
+}
+
+[data-theme='fashion-women'] .header-logo span {
+    color: #ff3366;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  justify-self: end;
+}
+
+.cart-trigger {
+  position: relative;
+  background: transparent;
+  border: 1px solid var(--men-gold, #c9a96e);
+  color: var(--men-gold, #c9a96e);
+  width: 45px;
+  height: 45px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.3s;
+  border-radius: 4px;
+}
+
+.cart-trigger span:not(.cart-count) {
+    display: none; /* Hide 'PANIER' text in this premium version */
+}
+
+
+[data-theme='fashion-women'] .cart-trigger {
+    border-color: #ff3366;
+    color: #ff3366;
+}
+
+.cart-trigger:hover {
+  background: var(--men-gold, #c9a96e);
+  color: #000;
+}
+
+[data-theme='fashion-women'] .cart-trigger:hover {
+    background: #ff3366;
+    color: #fff;
+}
+
+.cart-count {
+  background: #ff3366;
+  color: white;
+  font-size: 0.7rem;
+  padding: 2px 6px;
+  border-radius: 50%;
+  position: absolute;
+  top: -10px;
+  right: -10px;
+}

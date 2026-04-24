@@ -1,0 +1,110 @@
+/* SmartTechOrderSuccess.css */
+
+.tech-success-page {
+    background-color: var(--tech-bg);
+    color: var(--tech-text);
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+    padding-top: 80px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.tech-success-container {
+    max-width: 600px;
+    width: 90%;
+    margin: 4rem auto;
+    text-align: center;
+    background: var(--tech-surface);
+    padding: 4rem 3rem;
+    border-radius: 24px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.04);
+}
+
+.tech-success-icon {
+    width: 80px;
+    height: 80px;
+    background: #E8F5E9;
+    color: #34C759;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 2rem;
+}
+
+.tech-success-container h1 {
+    font-size: 2.2rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    margin-bottom: 1rem;
+}
+
+.tech-success-container p {
+    font-size: 1.1rem;
+    color: var(--tech-text-secondary);
+    line-height: 1.5;
+    margin-bottom: 3rem;
+}
+
+.tech-order-ref {
+    background: var(--tech-bg);
+    border: 1px solid var(--tech-border);
+    padding: 1.5rem;
+    border-radius: 16px;
+    margin-bottom: 3rem;
+}
+
+.tech-order-ref span {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--tech-text-secondary);
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: 600;
+}
+
+.tech-order-ref strong {
+    font-size: 1.4rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+}
+
+.tech-success-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.tech-success-actions button {
+    padding: 1rem 2rem;
+    border-radius: 980px;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.tech-btn-primary {
+    background: var(--tech-accent);
+    color: white;
+    border: none;
+}
+
+.tech-btn-primary:hover {
+    background: var(--tech-accent-hover);
+}
+
+.tech-btn-outline {
+    background: transparent;
+    color: var(--tech-text);
+    border: 1px solid var(--tech-border);
+}
+
+.tech-btn-outline:hover {
+    background: var(--tech-surface-alt);
+}

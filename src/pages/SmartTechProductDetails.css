@@ -1,0 +1,290 @@
+/* SmartTechProductDetails.css */
+
+.tech-product-page {
+    background-color: var(--tech-bg);
+    color: var(--tech-text);
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+    padding-top: 60px; /* Header height */
+}
+
+/* ── BREADCRUMB ── */
+.tech-breadcrumb {
+    padding: 1.5rem 4%;
+    font-size: 0.85rem;
+    color: var(--tech-text-secondary);
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.tech-breadcrumb a {
+    color: var(--tech-text-secondary);
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.tech-breadcrumb a:hover {
+    color: var(--tech-text);
+}
+
+.tech-breadcrumb .separator {
+    margin: 0 0.5rem;
+    opacity: 0.5;
+}
+
+/* ── LAYOUT ── */
+.tech-product-container {
+    display: flex;
+    gap: 4rem;
+    padding: 0 4% 6rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* ── GALLERY ── */
+.tech-gallery {
+    flex: 1.2;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.tech-main-image {
+    background-color: var(--tech-surface);
+    border-radius: 24px;
+    padding: 4rem;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.tech-main-image img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+}
+
+/* We could add thumbnails here similar to gaming if needed, 
+   but for Smart Tech a minimalist single focus image or dot indicators is nice. */
+   
+.tech-thumbnails {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.tech-thumb {
+    width: 80px;
+    height: 80px;
+    border-radius: 12px;
+    background-color: var(--tech-surface);
+    padding: 0.5rem;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: all 0.2s;
+    opacity: 0.6;
+}
+
+.tech-thumb:hover {
+    opacity: 1;
+}
+
+.tech-thumb.active {
+    border-color: var(--tech-accent);
+    opacity: 1;
+}
+
+.tech-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+}
+
+/* ── PRODUCT INFO ── */
+.tech-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.tech-badge-new {
+    color: var(--tech-accent);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+}
+
+.tech-info h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    margin-bottom: 0.5rem;
+    line-height: 1.1;
+}
+
+.tech-price {
+    font-size: 1.5rem;
+    color: var(--tech-text-secondary);
+    font-weight: 500;
+    margin-bottom: 2rem;
+}
+
+/* ── SELECTORS ── */
+.tech-selector-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    letter-spacing: -0.01em;
+}
+
+.tech-color-title span {
+    color: var(--tech-text-secondary);
+    font-weight: 400;
+    margin-left: 0.5rem;
+}
+
+.tech-colors {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.tech-color-btn {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 2px solid transparent;
+    cursor: pointer;
+    box-shadow: 0 0 0 2px var(--tech-bg), 0 0 0 3px rgba(0,0,0,0.1);
+    transition: all 0.2s;
+}
+
+.tech-color-btn.active {
+    box-shadow: 0 0 0 2px var(--tech-bg), 0 0 0 4px var(--tech-accent);
+}
+
+.tech-capacities {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-bottom: 3rem;
+}
+
+.tech-capacity-btn {
+    padding: 1.5rem;
+    border: 1px solid var(--tech-border);
+    border-radius: 12px;
+    background: transparent;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.2s;
+}
+
+.tech-capacity-btn span {
+    display: block;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.tech-capacity-btn small {
+    color: var(--tech-text-secondary);
+    font-size: 0.8rem;
+}
+
+.tech-capacity-btn:hover {
+    border-color: #86868B;
+}
+
+.tech-capacity-btn.active {
+    border-color: var(--tech-accent);
+    box-shadow: 0 0 0 1px var(--tech-accent);
+}
+
+/* ── ACTIONS ── */
+.tech-actions {
+    background: var(--tech-surface);
+    padding: 2rem;
+    border-radius: 16px;
+    margin-bottom: 3rem;
+}
+
+.tech-delivery-info {
+    font-size: 0.9rem;
+    color: var(--tech-text-secondary);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.tech-delivery-info .green {
+    color: #008000;
+    font-weight: 500;
+}
+
+.tech-purchase-btn {
+    width: 100%;
+    padding: 1.2rem;
+    background-color: var(--tech-accent);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-family: inherit;
+    font-size: 1.1rem;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.2s;
+}
+
+.tech-purchase-btn:hover {
+    background-color: var(--tech-accent-hover);
+    transform: scale(1.01);
+}
+
+/* ── DETAILS ACCORDION ── */
+.tech-details-section {
+    border-top: 1px solid var(--tech-border);
+    padding-top: 2rem;
+}
+
+.tech-detail-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+    font-weight: 500;
+    cursor: pointer;
+    border-bottom: 1px solid var(--tech-border);
+}
+
+.tech-detail-content {
+    color: var(--tech-text-secondary);
+    line-height: 1.6;
+    padding: 1rem 0 2rem;
+    font-size: 0.95rem;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .tech-product-container {
+        flex-direction: column;
+        padding: 0 4% 3rem;
+    }
+    .tech-main-image {
+        height: 400px;
+        padding: 2rem;
+    }
+    .tech-info h1 {
+        font-size: 2.2rem;
+    }
+}

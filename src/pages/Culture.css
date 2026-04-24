@@ -1,0 +1,274 @@
+/* Culture.css - Esthétique "Savant & Sophistiqué" */
+
+:root {
+    --cult-bg: #FDFCF8; /* Papier ivoire doux */
+    --cult-text: #1A1A1A; /* Noir encre */
+    --cult-accent: #8C2F39; /* Rouge bordeaux bibliothèque */
+    --cult-accent-light: #F4E8E9;
+    --cult-border: #E5E1D8;
+    --cult-surface: #FFFFFF;
+    --cult-serif: 'Playfair Display', serif;
+    --cult-sans: 'Inter', sans-serif;
+}
+
+.cult-page {
+    background-color: var(--cult-bg);
+    color: var(--cult-text);
+    min-height: 100vh;
+    font-family: var(--cult-sans);
+}
+
+/* ── HEADER ── */
+.cult-header {
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+    background: rgba(253, 252, 248, 0.9);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--cult-border);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+}
+
+.cult-logo {
+    font-family: var(--cult-serif);
+    font-size: 1.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    color: var(--cult-accent);
+}
+
+.cult-nav {
+    display: flex;
+    gap: 2.5rem;
+}
+
+.cult-nav-link {
+    background: none;
+    border: none;
+    font-family: var(--cult-sans);
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--cult-text);
+    cursor: pointer;
+    position: relative;
+    padding: 0.5rem 0;
+}
+
+.cult-nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: var(--cult-accent);
+    transition: width 0.3s ease;
+}
+
+.cult-nav-link:hover::after {
+    width: 100%;
+}
+
+.cult-header-actions {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.cult-icon-btn {
+    background: none;
+    border: none;
+    color: var(--cult-text);
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 50%;
+    transition: background 0.2s;
+}
+
+.cult-icon-btn:hover {
+    background: var(--cult-accent-light);
+}
+
+/* ── HERO ── */
+.cult-hero {
+    padding: 180px 5% 100px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    max-width: 1400px;
+    margin: 0 auto;
+    align-items: center;
+}
+
+.cult-hero-content h1 {
+    font-family: var(--cult-serif);
+    font-size: 4.5rem;
+    line-height: 1.1;
+    margin-bottom: 2rem;
+    font-weight: 800;
+}
+
+.cult-hero-content p {
+    font-size: 1.25rem;
+    line-height: 1.7;
+    color: #4A4A4A;
+    margin-bottom: 3rem;
+    max-width: 500px;
+}
+
+.cult-btn-group {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.cult-btn {
+    padding: 1.2rem 2.5rem;
+    border-radius: 4px;
+    font-family: var(--cult-sans);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.cult-btn-primary {
+    background: var(--cult-accent);
+    color: white;
+    border: none;
+}
+
+.cult-btn-primary:hover {
+    background: #6D242C;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(140, 47, 57, 0.2);
+}
+
+.cult-btn-outline {
+    background: transparent;
+    color: var(--cult-accent);
+    border: 1px solid var(--cult-accent);
+}
+
+.cult-btn-outline:hover {
+    background: var(--cult-accent-light);
+}
+
+.cult-hero-image {
+    position: relative;
+}
+
+.cult-hero-image img {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 20px 20px 60px rgba(0,0,0,0.1);
+}
+
+/* ── BENTO / FEATURED ── */
+.cult-featured {
+    padding: 100px 5%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.cult-section-title {
+    font-family: var(--cult-serif);
+    font-size: 2.5rem;
+    margin-bottom: 4rem;
+    text-align: center;
+}
+
+.cult-bento {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 350px);
+    gap: 2rem;
+}
+
+.cult-bento-item {
+    background: var(--cult-surface);
+    border: 1px solid var(--cult-border);
+    border-radius: 8px;
+    padding: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.cult-bento-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 30px 60px rgba(0,0,0,0.08);
+}
+
+.cult-bento-item.large {
+    grid-column: span 2;
+    background: #1A1A1A;
+    color: white;
+}
+
+.cult-bento-item h3 {
+    font-family: var(--cult-serif);
+    font-size: 1.8rem;
+    margin-bottom: 0.8rem;
+    position: relative;
+    z-index: 2;
+}
+
+.cult-bento-item p {
+    font-size: 1rem;
+    color: #666;
+    position: relative;
+    z-index: 2;
+}
+
+.large p {
+    color: #AAA;
+}
+
+.cult-image-bg {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 60%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.8;
+}
+
+/* Responsive */
+@media (max-width: 1000px) {
+    .cult-hero {
+        grid-template-columns: 1fr;
+        padding-top: 140px;
+        text-align: center;
+    }
+    .cult-hero-content p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .cult-btn-group {
+        justify-content: center;
+    }
+    .cult-bento {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+    }
+    .cult-bento-item {
+        height: 350px;
+    }
+    .cult-bento-item.large {
+        grid-column: span 1;
+    }
+}

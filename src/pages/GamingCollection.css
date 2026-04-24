@@ -1,0 +1,461 @@
+/* GamingCollection.css - Cyberpunk Terminal Aesthetic */
+
+.gaming-collection-page {
+    background-color: var(--gaming-bg);
+    color: var(--gaming-white);
+    min-height: 100vh;
+    font-family: 'Rajdhani', sans-serif;
+}
+
+/* ── HUD HEADER ── */
+.gaming-hud-header {
+    background: rgba(9, 14, 23, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(0, 229, 255, 0.2);
+    padding: 1.5rem 4rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.hud-nav-links {
+    display: flex;
+    gap: 3rem;
+    list-style: none;
+}
+
+.hud-nav-links li {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700;
+    font-size: 0.8rem;
+    letter-spacing: 0.15em;
+    cursor: pointer;
+    transition: all 0.3s;
+    color: var(--gaming-gray);
+    position: relative;
+    padding-bottom: 5px;
+}
+
+.hud-nav-links li:hover, .hud-nav-links li.active {
+    color: var(--gaming-cyan);
+    text-shadow: 0 0 10px rgba(0, 229, 255, 0.5);
+}
+
+.hud-actions {
+    display: flex;
+    align-items: center;
+}
+
+.cyber-cart-btn {
+    background: transparent;
+    border: 1px solid rgba(0, 229, 255, 0.3);
+    color: var(--gaming-cyan);
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.cyber-cart-btn:hover {
+    background: rgba(0, 229, 255, 0.1);
+    box-shadow: 0 0 15px rgba(0, 229, 255, 0.3);
+}
+
+.cyber-badge {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background: var(--gaming-cyan);
+    color: var(--gaming-bg);
+    font-weight: 800;
+    font-size: 0.7rem;
+    padding: 0.1rem 0.4rem;
+    border-radius: 2px;
+}
+
+/* ── BREADCRUMB ── */
+.cyber-breadcrumb {
+    padding: 2rem 4%;
+    font-size: 0.75rem;
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 0.15em;
+    color: var(--gaming-gray);
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.cyber-breadcrumb span { cursor: pointer; transition: color 0.3s; }
+.cyber-breadcrumb span:hover { color: var(--gaming-cyan); }
+.cyber-breadcrumb span.active { color: var(--gaming-cyan); font-weight: 800; }
+
+/* ── HEADER ── */
+.gaming-collection-header {
+    padding: 0 4% 3rem 4%;
+}
+
+.gaming-collection-header h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    font-weight: 900;
+    color: var(--gaming-white);
+    letter-spacing: 0.05em;
+}
+
+.gaming-collection-header .glitch-text {
+    color: var(--gaming-cyan);
+    position: relative;
+    display: inline-block;
+}
+
+.gaming-collection-header p {
+    color: var(--gaming-gray);
+    font-size: 1.1rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+}
+
+/* ── MAIN LAYOUT ── */
+.gaming-container {
+    display: flex;
+    padding: 0 4% 8rem;
+    gap: 4rem;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+/* ── SIDEBAR PANEL ── */
+.gaming-sidebar {
+    width: 280px;
+    flex-shrink: 0;
+}
+
+.cyber-filter-group {
+    margin-bottom: 3.5rem;
+    background: var(--gaming-panel);
+    border: 1px solid rgba(0, 229, 255, 0.1);
+    padding: 1.5rem;
+    border-radius: 2px;
+}
+
+.cyber-filter-group h3 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 0.2em;
+    font-weight: 800;
+    margin-bottom: 2rem;
+    color: var(--gaming-cyan);
+    border-left: 3px solid var(--gaming-cyan);
+    padding-left: 0.8rem;
+}
+
+.cyber-filter-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.cyber-filter-list li {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    color: var(--gaming-gray);
+    transition: all 0.3s;
+    letter-spacing: 0.05em;
+}
+
+.cyber-filter-list li:hover {
+    color: var(--gaming-white);
+    transform: translateX(5px);
+}
+
+.cyber-filter-list li.active {
+    color: var(--gaming-cyan);
+    font-weight: 800;
+    text-shadow: 0 0 5px rgba(0, 229, 255, 0.4);
+}
+
+.cyber-slider {
+    width: 100%;
+    accent-color: var(--gaming-cyan);
+    height: 2px;
+    background: rgba(255,255,255,0.1);
+    outline: none;
+}
+
+.cyber-price-labels {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+    font-size: 0.85rem;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700;
+    color: var(--gaming-cyan);
+}
+
+.cyber-search {
+    background: rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(0, 229, 255, 0.2);
+    padding: 0.8rem 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    border-radius: 2px;
+}
+
+.cyber-search input {
+    background: transparent;
+    border: none;
+    color: var(--gaming-white);
+    font-size: 0.9rem;
+    font-family: 'Rajdhani', sans-serif;
+    width: 100%;
+    outline: none;
+    letter-spacing: 0.05em;
+}
+
+/* ── MAIN CONTENT ── */
+.gaming-main {
+    flex: 1;
+}
+
+.cyber-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 3rem;
+    border-bottom: 1px solid rgba(0, 229, 255, 0.1);
+    padding-bottom: 1.5rem;
+}
+
+.cyber-results-count {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+    color: var(--gaming-gray);
+}
+
+.cyber-sort-by {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700;
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(0, 229, 255, 0.05);
+    border: 1px solid rgba(0, 229, 255, 0.2);
+    padding: 0.6rem 1rem;
+    position: relative;
+    transition: all 0.3s;
+}
+
+.cyber-sort-by:hover {
+    border-color: var(--gaming-cyan);
+    background: rgba(0, 229, 255, 0.1);
+}
+
+.cyber-sort-by span { color: var(--gaming-cyan); }
+
+.cyber-sort-dropdown {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    margin-top: 5px;
+    background: var(--gaming-panel);
+    border: 1px solid var(--gaming-cyan);
+    width: 200px;
+    z-index: 50;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+}
+
+.cyber-sort-item {
+    padding: 0.8rem 1rem;
+    cursor: pointer;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    transition: all 0.2s;
+}
+
+.cyber-sort-item:hover {
+    background: rgba(0, 229, 255, 0.1);
+    color: var(--gaming-cyan);
+}
+
+/* ── GRID ── */
+.gaming-product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2.5rem;
+}
+
+.cyber-product-card {
+    background: var(--gaming-panel);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 2px;
+    overflow: hidden;
+    cursor: pointer;
+    position: relative;
+    transition: all 0.4s ease;
+}
+
+.cyber-product-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 2px;
+    height: 0;
+    background: var(--gaming-cyan);
+    transition: height 0.4s ease;
+    z-index: 10;
+}
+
+.cyber-product-card:hover {
+    border-color: rgba(0, 229, 255, 0.3);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.cyber-product-card:hover::before {
+    height: 100%;
+}
+
+.cyber-product-img {
+    height: 320px;
+    position: relative;
+    overflow: hidden;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cyber-product-img img {
+    width: 80%;
+    height: 80%;
+    object-fit: contain;
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    filter: drop-shadow(0 10px 20px rgba(0,0,0,0.5));
+}
+
+.cyber-product-card:hover .cyber-product-img img {
+    transform: scale(1.1);
+}
+
+/* Simulate scanning effect */
+.cyber-product-card::after {
+    content: '';
+    position: absolute;
+    top: -100%;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: rgba(0, 229, 255, 0.5);
+    box-shadow: 0 0 10px var(--gaming-cyan);
+    transition: top 0.6s ease;
+    pointer-events: none;
+    z-index: 5;
+}
+
+.cyber-product-card:hover::after {
+    top: 100%;
+}
+
+.cyber-sku {
+    position: absolute;
+    top: 1rem;
+    left: 1.2rem;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.65rem;
+    font-weight: 700;
+    color: var(--gaming-gray);
+    letter-spacing: 0.1em;
+    z-index: 2;
+}
+
+.cyber-new-badge {
+    position: absolute;
+    top: 1rem;
+    right: 1.2rem;
+    background: var(--gaming-cyan);
+    color: var(--gaming-bg);
+    padding: 0.2rem 0.5rem;
+    font-size: 0.65rem;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    z-index: 2;
+}
+
+.cyber-product-info {
+    padding: 1.5rem;
+    position: relative;
+    border-top: 1px solid rgba(255,255,255,0.05);
+}
+
+.cyber-product-info h4 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+    color: var(--gaming-white);
+    line-height: 1.2;
+}
+
+.cyber-product-info p {
+    color: var(--gaming-cyan-dark);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+}
+
+.cyber-price {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 800;
+    font-size: 1.2rem;
+    color: var(--gaming-cyan);
+    display: inline-block;
+}
+
+.cyber-loading {
+    padding: 10rem 0;
+    text-align: center;
+    color: var(--gaming-cyan);
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700;
+    letter-spacing: 0.2rem;
+    animation: blink 1.5s infinite;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; text-shadow: 0 0 10px var(--gaming-cyan); }
+    50% { opacity: 0.5; text-shadow: none; }
+}
+
+@media (max-width: 1024px) {
+    .gaming-container { flex-direction: column; }
+    .gaming-sidebar { width: 100%; display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+    .cyber-filter-group { margin-bottom: 0; }
+}
+
+@media (max-width: 768px) {
+    .gaming-sidebar { grid-template-columns: 1fr; }
+    .gaming-hud-header { padding: 1rem 2rem; }
+    .hud-nav-links { display: none; }
+    .gaming-collection-header h1 { font-size: 2.5rem; }
+}

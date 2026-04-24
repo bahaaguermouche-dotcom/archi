@@ -1,0 +1,208 @@
+.men-success-page {
+    background-color: #0d0d0d;
+    color: var(--men-white);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 100px 5%;
+    position: relative;
+    overflow: hidden;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.success-content {
+    max-width: 600px;
+    width: 100%;
+    text-align: center;
+    position: relative;
+    z-index: 5;
+}
+
+/* ── VISUAL ── */
+.success-visual {
+    margin-bottom: 4rem;
+    display: flex;
+    justify-content: center;
+}
+
+.main-icon-wrapper {
+    position: relative;
+    color: var(--men-gold);
+}
+
+.aura {
+    position: absolute;
+    inset: -20px;
+    background: radial-gradient(circle, rgba(201, 169, 110, 0.2) 0%, transparent 70%);
+    border-radius: 50%;
+    filter: blur(10px);
+    animation: aura-pulse 3s infinite ease-in-out;
+}
+
+@keyframes aura-pulse {
+    0%, 100% { transform: scale(1); opacity: 0.5; }
+    50% { transform: scale(1.3); opacity: 0.8; }
+}
+
+/* ── TEXT ── */
+.success-text h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    letter-spacing: -0.02rem;
+    margin-bottom: 1.5rem;
+}
+
+.order-id {
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 0.2rem;
+    color: var(--men-gold);
+    margin-bottom: 2rem;
+}
+
+.status-info {
+    font-size: 0.95rem;
+    color: var(--men-gray);
+    line-height: 1.8;
+    margin-bottom: 4rem;
+}
+
+/* ── RECAP CARD ── */
+.order-recap-card {
+    background: rgba(255,255,255,0.02);
+    border: 1px solid rgba(255,255,255,0.05);
+    border-radius: 4px;
+    text-align: left;
+    margin-bottom: 4rem;
+}
+
+.recap-header {
+    padding: 2rem;
+    border-bottom: 1px solid rgba(255,255,255,0.03);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.recap-header h3 {
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.1rem;
+    color: var(--men-gray);
+}
+
+.action-links {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.action-links button {
+    font-size: 0.7rem;
+    font-weight: 800;
+    color: var(--men-gray);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: color 0.3s;
+}
+
+.action-links button:hover { color: var(--men-white); }
+
+.recap-body {
+    padding: 2.5rem;
+}
+
+.recap-items {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.recap-item-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    color: var(--men-white);
+}
+
+.recap-footer {
+    border-top: 1px solid rgba(255,255,255,0.05);
+    padding-top: 1.5rem;
+}
+
+.total-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 900;
+    font-size: 1.2rem;
+    color: var(--men-gold);
+}
+
+/* ── FOOTER ── */
+.success-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    align-items: center;
+}
+
+.gold-btn-full {
+    width: 100%;
+    background: var(--men-gold);
+    color: var(--men-charcoal);
+    padding: 1.5rem;
+    font-weight: 900;
+    font-size: 0.9rem;
+    letter-spacing: 0.1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    transition: all 0.3s;
+}
+
+.gold-btn-full:hover { background: #e2c08d; transform: translateY(-2px); }
+
+.btn-text {
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 0.1rem;
+    color: var(--men-gray);
+    transition: color 0.3s;
+}
+
+.btn-text:hover { color: var(--men-white); }
+
+/* ── DECORATIVE ── */
+.background-decoration {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.gold-gradient-top {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 300px;
+    background: linear-gradient(to bottom, rgba(201, 169, 110, 0.05) 0%, transparent 100%);
+}
+
+.portal-text {
+    position: absolute;
+    bottom: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 8rem;
+    font-weight: 900;
+    color: rgba(255,255,255,0.02);
+    white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+    .success-text h1 { font-size: 2rem; }
+}

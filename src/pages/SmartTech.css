@@ -1,0 +1,338 @@
+/* SmartTech.css - Pristine Minimalist Aesthetic (Apple-like) */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --tech-bg: #FFFFFF;
+    --tech-surface: #F5F5F7;
+    --tech-surface-alt: #E8E8ED;
+    --tech-text: #1D1D1F;
+    --tech-text-secondary: #86868B;
+    --tech-accent: #0066CC;
+    --tech-accent-hover: #0077ED;
+    --tech-border: rgba(0, 0, 0, 0.08);
+}
+
+.tech-page {
+    background-color: var(--tech-bg);
+    color: var(--tech-text);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+    letter-spacing: -0.01em;
+}
+
+/* ── HEADER ── */
+.tech-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 4%;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+    border-bottom: 1px solid var(--tech-border);
+}
+
+.tech-logo {
+    font-size: 1.25rem;
+    font-weight: 600;
+    cursor: pointer;
+    letter-spacing: -0.02em;
+}
+
+.tech-nav {
+    display: flex;
+    gap: 2rem;
+}
+
+.tech-nav-link {
+    font-size: 0.85rem;
+    color: var(--tech-text);
+    text-decoration: none;
+    font-weight: 400;
+    transition: all 0.3s ease;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    font-family: inherit;
+}
+
+.tech-nav-link:hover {
+    color: var(--tech-accent);
+    background: var(--tech-surface);
+}
+
+.tech-header-actions {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.tech-icon-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--tech-text);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.2s;
+}
+
+.tech-icon-btn:hover {
+    opacity: 0.6;
+}
+
+/* ── HERO SECTION ── */
+.tech-hero {
+    padding: 8rem 4% 4rem;
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(180deg, var(--tech-surface) 0%, var(--tech-bg) 100%);
+}
+
+.tech-hero h1 {
+    font-size: 4.5rem;
+    font-weight: 700;
+    line-height: 1.05;
+    margin-bottom: 1rem;
+    letter-spacing: -0.04em;
+    max-width: 900px;
+}
+
+.tech-hero p {
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: var(--tech-text-secondary);
+    max-width: 700px;
+    margin: 0 auto 3rem;
+    line-height: 1.4;
+}
+
+.tech-btn-group {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    margin-bottom: 4rem;
+}
+
+.tech-btn {
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 500;
+    padding: 0.8rem 2rem;
+    border-radius: 980px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    border: none;
+    transition: all 0.2s ease;
+}
+
+.tech-btn-primary {
+    background-color: var(--tech-accent);
+    color: white;
+}
+
+.tech-btn-primary:hover {
+    background-color: var(--tech-accent-hover);
+    transform: scale(1.02);
+}
+
+.tech-btn-secondary {
+    background-color: var(--tech-surface-alt);
+    color: var(--tech-text);
+}
+
+.tech-btn-secondary:hover {
+    background-color: #d1d1d6;
+}
+
+.tech-btn-outline {
+    background-color: transparent;
+    color: var(--tech-accent);
+    padding: 0;
+}
+
+.tech-btn-outline:hover {
+    text-decoration: underline;
+}
+
+.tech-hero-image {
+    max-width: 1000px;
+    width: 100%;
+    margin-top: 2rem;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.05);
+}
+
+.tech-hero-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+/* ── CATEGORIES (BENTO GRID) ── */
+.tech-bento-section {
+    padding: 6rem 4%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.tech-section-title {
+    font-size: 2.5rem;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 3rem;
+    letter-spacing: -0.02em;
+}
+
+.tech-bento-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 1.5rem;
+}
+
+.tech-bento-item {
+    background-color: var(--tech-surface);
+    border-radius: 24px;
+    overflow: hidden;
+    position: relative;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 3rem;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tech-bento-item:hover {
+    transform: scale(1.01);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+.tech-bento-item.full-width {
+    grid-column: span 2;
+    height: 400px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.bento-content {
+    z-index: 2;
+    max-width: 400px;
+}
+
+.tech-bento-item h3 {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    letter-spacing: -0.02em;
+}
+
+.tech-bento-item p {
+    font-size: 1.1rem;
+    color: var(--tech-text-secondary);
+    margin-bottom: 1.5rem;
+}
+
+.bento-image {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 80%;
+    height: 70%;
+    object-fit: contain;
+    object-position: bottom right;
+    z-index: 1;
+    transition: transform 0.4s ease;
+}
+
+.tech-bento-item:hover .bento-image {
+    transform: scale(1.05);
+}
+
+.tech-bento-item.full-width .bento-image {
+    position: relative;
+    width: 50%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+}
+
+/* ── CATEGORY BAR ── */
+.tech-category-bar {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 2rem 4%;
+    background-color: var(--tech-bg);
+    border-top: 1px solid var(--tech-border);
+    border-bottom: 1px solid var(--tech-border);
+    overflow-x: auto;
+    scrollbar-width: none; /* Firefox */
+}
+
+.tech-category-bar::-webkit-scrollbar {
+    display: none;
+}
+
+.tech-cat-chip {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.8rem;
+    cursor: pointer;
+    opacity: 0.7;
+    transition: all 0.2s ease;
+    min-width: 80px;
+}
+
+.tech-cat-chip:hover {
+    opacity: 1;
+    transform: translateY(-2px);
+}
+
+.tech-cat-chip span {
+    font-size: 0.8rem;
+    font-weight: 500;
+    text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .tech-bento-grid {
+        grid-template-columns: 1fr;
+    }
+    .tech-bento-item.full-width {
+        grid-column: span 1;
+        flex-direction: column;
+        height: 600px;
+        align-items: flex-start;
+    }
+    .tech-bento-item.full-width .bento-image {
+        position: absolute;
+        width: 90%;
+        height: 50%;
+    }
+    .tech-hero h1 { font-size: 3rem; }
+    .tech-hero p { font-size: 1.2rem; }
+}

@@ -1,0 +1,277 @@
+/* CultureCollection.css */
+
+.cult-collection-page {
+    background-color: #FDFCF8;
+    min-height: 100vh;
+    padding-top: 80px;
+    color: #1A1A1A;
+}
+
+.cult-collection-header-section {
+    padding: 60px 10% 40px;
+    background: linear-gradient(180deg, #F9F7F0 0%, #FDFCF8 100%);
+    border-bottom: 1px solid #E5E1D8;
+    text-align: center;
+}
+
+.cult-breadcrumb {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #8C2F39;
+    margin-bottom: 20px;
+}
+
+.cult-breadcrumb span {
+    cursor: pointer;
+    opacity: 0.6;
+    transition: opacity 0.2s;
+}
+
+.cult-breadcrumb span:hover {
+    opacity: 1;
+}
+
+.cult-breadcrumb span.active {
+    opacity: 1;
+    font-weight: 700;
+}
+
+.cult-collection-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin-bottom: 30px;
+    color: #1A1A1A;
+}
+
+.cult-subnav-scroll {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    overflow-x: auto;
+    padding: 10px 0;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.cult-subnav-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+.cult-subnav-item {
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #666;
+    padding: 8px 0;
+    position: relative;
+    white-space: nowrap;
+    transition: color 0.3s;
+}
+
+.cult-subnav-item:hover {
+    color: #1A1A1A;
+}
+
+.cult-subnav-item.active {
+    color: #8C2F39;
+}
+
+.cult-subnav-item.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #8C2F39;
+}
+
+/* Main Content */
+.cult-main-content {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 40px 5%;
+}
+
+.cult-controls-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #E5E1D8;
+}
+
+.cult-count {
+    font-size: 0.9rem;
+    color: #666;
+    font-style: italic;
+}
+
+.cult-select {
+    background: transparent;
+    border: 1px solid #E5E1D8;
+    padding: 8px 15px;
+    border-radius: 4px;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.85rem;
+    color: #1A1A1A;
+    cursor: pointer;
+}
+
+/* Grid */
+.cult-product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 40px;
+}
+
+.cult-card {
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.cult-card:hover {
+    transform: translateY(-5px);
+}
+
+.cult-card-image {
+    position: relative;
+    aspect-ratio: 3/4;
+    overflow: hidden;
+    background-color: #F9F7F0;
+    border-radius: 4px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.cult-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.cult-card:hover .cult-card-image img {
+    transform: scale(1.05);
+}
+
+.cult-card-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(140, 47, 57, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.cult-card-overlay span {
+    background: white;
+    color: #8C2F39;
+    padding: 10px 20px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-radius: 2px;
+}
+
+.cult-card:hover .cult-card-overlay {
+    opacity: 1;
+}
+
+.cult-card-info {
+    padding: 20px 0;
+}
+
+.cult-card-category {
+    display: block;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #8C2F39;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.cult-card-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.25rem;
+    margin-bottom: 15px;
+    line-height: 1.3;
+}
+
+.cult-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cult-card-price {
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.cult-add-btn {
+    background: transparent;
+    border: 1px solid #E5E1D8;
+    color: #1A1A1A;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.cult-add-btn:hover {
+    background: #8C2F39;
+    border-color: #8C2F39;
+    color: white;
+}
+
+/* Empty State */
+.cult-empty-state {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 100px 0;
+}
+
+.cult-empty-state p {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.cult-collection-footer {
+    text-align: center;
+    padding: 60px 0;
+    border-top: 1px solid #E5E1D8;
+    font-size: 0.8rem;
+    color: #999;
+    background: #FDFCF8;
+}
+
+@media (max-width: 768px) {
+    .cult-collection-title {
+        font-size: 2.5rem;
+    }
+    .cult-subnav-scroll {
+        justify-content: flex-start;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}

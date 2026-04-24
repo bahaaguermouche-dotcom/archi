@@ -1,0 +1,499 @@
+/* Gaming.css - Cyberpunk / Sci-Fi Aesthetic */
+
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Orbitron:wght@400;500;700;900&display=swap');
+
+:root {
+    --gaming-bg: #090e17; /* Deep dark blue/black */
+    --gaming-panel: #0d141e;
+    --gaming-cyan: #00e5ff;
+    --gaming-cyan-dark: #005a66;
+    --gaming-white: #ffffff;
+    --gaming-gray: #8a9bb3;
+    --gaming-green: #39ff14; /* For positive stats */
+}
+
+.gaming-page {
+    background-color: var(--gaming-bg);
+    color: var(--gaming-white);
+    min-height: 100vh;
+    font-family: 'Rajdhani', sans-serif;
+    overflow-x: hidden;
+}
+
+.cyber-text {
+    color: var(--gaming-cyan);
+    text-transform: uppercase;
+}
+
+.cyber-text.italic {
+    font-style: italic;
+}
+
+/* ── HEADER ── */
+.gaming-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 4%;
+    background: transparent;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+.header-logo {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 900;
+    cursor: pointer;
+    letter-spacing: 0.1em;
+}
+
+.header-status {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--gaming-cyan);
+    letter-spacing: 0.1em;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    background-color: var(--gaming-cyan);
+    border-radius: 50%;
+    box-shadow: 0 0 10px var(--gaming-cyan);
+    animation: pulse-dot 2s infinite;
+}
+
+@keyframes pulse-dot {
+    0%, 100% { opacity: 1; box-shadow: 0 0 10px var(--gaming-cyan); }
+    50% { opacity: 0.5; box-shadow: 0 0 2px var(--gaming-cyan); }
+}
+
+/* ── HERO SECTION ── */
+.gaming-hero {
+    min-height: 85vh;
+    padding: 8rem 4% 4rem;
+    display: flex;
+    align-items: center;
+    position: relative;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+.hero-content {
+    flex: 1;
+    z-index: 2;
+    padding-right: 4rem;
+}
+
+.hero-eyebrow {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    color: var(--gaming-cyan);
+    background: rgba(0, 229, 255, 0.1);
+    padding: 0.4rem 1rem;
+    border-left: 2px solid var(--gaming-cyan);
+    display: inline-block;
+    margin-bottom: 2rem;
+}
+
+.hero-content h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 5.5rem;
+    font-weight: 900;
+    line-height: 1.1;
+    margin-bottom: 2rem;
+    letter-spacing: -0.02em;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    color: var(--gaming-gray);
+    max-width: 500px;
+    line-height: 1.6;
+    margin-bottom: 3rem;
+    font-weight: 500;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.cyber-btn {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    padding: 1.2rem 2.5rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+}
+
+.cyber-btn.primary {
+    background-color: var(--gaming-cyan);
+    color: var(--gaming-bg);
+    border: none;
+    box-shadow: 0 0 20px rgba(0, 229, 255, 0.2);
+}
+
+.cyber-btn.primary:hover {
+    box-shadow: 0 0 30px rgba(0, 229, 255, 0.5);
+    transform: translateY(-2px);
+}
+
+.cyber-btn.secondary {
+    background-color: transparent;
+    color: var(--gaming-cyan);
+    border: 1px solid var(--gaming-cyan-dark);
+}
+
+.cyber-btn.secondary:hover {
+    border-color: var(--gaming-cyan);
+    background-color: rgba(0, 229, 255, 0.05);
+}
+
+.hero-visual {
+    flex: 1.2;
+    position: relative;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-img-container {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    border-radius: 4px;
+    overflow: hidden;
+    mask-image: linear-gradient(to right, transparent, black 20%, black 80%, transparent);
+    -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+}
+
+.hero-img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* Like a monitor setup */
+    transform: scale(1.1);
+}
+
+.hero-img-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, var(--gaming-bg) 0%, transparent 30%, transparent 70%, var(--gaming-bg) 100%);
+}
+
+.server-location {
+    position: absolute;
+    bottom: -2rem;
+    right: 0;
+    text-align: right;
+    font-family: 'Orbitron', sans-serif;
+    z-index: 10;
+}
+
+.server-location span {
+    display: block;
+    font-size: 0.7rem;
+    color: var(--gaming-cyan-dark);
+    letter-spacing: 0.15em;
+    margin-bottom: 0.3rem;
+}
+
+.server-location strong {
+    font-size: 0.9rem;
+    color: var(--gaming-gray);
+    letter-spacing: 0.1em;
+}
+
+/* ── STATS BAR ── */
+.gaming-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    padding: 0 4%;
+    margin-bottom: 6rem;
+    max-width: 1600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.stat-box {
+    background: rgba(13, 20, 30, 0.6);
+    border: 1px solid var(--gaming-cyan-dark);
+    padding: 1.5rem;
+    border-radius: 2px;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s;
+}
+
+.stat-box::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: var(--gaming-cyan);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s;
+}
+
+.stat-box:hover::before {
+    transform: scaleX(1);
+}
+
+.stat-box:hover {
+    background: rgba(13, 20, 30, 0.9);
+    border-color: rgba(0, 229, 255, 0.5);
+}
+
+.stat-label {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--gaming-cyan);
+    letter-spacing: 0.15em;
+    margin-bottom: 0.8rem;
+}
+
+.stat-value {
+    display: flex;
+    align-items: flex-end;
+    gap: 0.8rem;
+}
+
+.stat-value strong {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2rem;
+    font-weight: 900;
+    line-height: 1;
+}
+
+.stat-change {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    padding-bottom: 0.2rem;
+}
+
+.stat-change.good { color: var(--gaming-green); }
+.stat-change.highlight { color: var(--gaming-cyan); }
+.stat-change.neutral { color: var(--gaming-gray); }
+
+/* ── SECTORIAL NAVIGATION (BENTO) ── */
+.sectorial-nav {
+    padding: 0 4% 6rem;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+.section-header-cyber {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.section-header-cyber h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    color: var(--gaming-white);
+    margin: 0;
+}
+
+.header-line {
+    flex: 1;
+    height: 1px;
+    background: rgba(0, 229, 255, 0.2);
+}
+
+.cyber-icon {
+    color: var(--gaming-cyan);
+}
+
+.bento-grid-cyber {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 250px 250px;
+    gap: 1.5rem;
+}
+
+/* Card basic setup */
+.cyber-card {
+    position: relative;
+    background: var(--gaming-panel);
+    border: 1px solid rgba(0, 229, 255, 0.1);
+    overflow: hidden;
+    cursor: pointer;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+}
+
+.cyber-card.tall {
+    grid-row: span 2;
+}
+
+/* Before element for top cyan line */
+.cyber-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 1.5rem;
+    width: 30px;
+    height: 2px;
+    background: var(--gaming-cyan);
+    z-index: 10;
+}
+
+.card-bg {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+}
+
+.card-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.6;
+    transition: opacity 0.4s;
+}
+
+.cyber-card:hover .card-bg img {
+    opacity: 0.8;
+}
+
+.card-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(9, 14, 23, 1) 0%, transparent 50%, rgba(9, 14, 23, 0.6) 100%);
+}
+
+.card-overlay-gradient {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(9, 14, 23, 0.9) 0%, transparent 100%);
+}
+
+.card-badge {
+    position: absolute;
+    z-index: 2;
+    background: var(--gaming-cyan);
+    color: var(--gaming-bg);
+    font-size: 0.6rem;
+    font-weight: 800;
+    padding: 0.2rem 0.5rem;
+    letter-spacing: 0.1em;
+}
+
+.card-badge.top-left {
+    top: 1.5rem;
+    left: 1.5rem;
+}
+
+.card-content {
+    position: relative;
+    z-index: 2;
+    padding: 1.5rem;
+    margin-top: auto; /* Push to bottom */
+}
+
+.card-type {
+    display: block;
+    font-size: 0.65rem;
+    font-weight: 700;
+    color: var(--gaming-cyan);
+    letter-spacing: 0.15em;
+    margin-bottom: 0.5rem;
+}
+
+.card-content h3 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 900;
+    margin-bottom: 1.5rem;
+    line-height: 1.1;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.65rem;
+    color: var(--gaming-gray);
+    letter-spacing: 0.1em;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 1rem;
+}
+
+.card-content-overlay {
+    position: relative;
+    z-index: 2;
+    padding: 1.5rem;
+    margin-top: auto;
+}
+
+.card-content-overlay h3 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 900;
+    margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+    .bento-grid-cyber {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: auto;
+    }
+    .cyber-card.tall {
+        grid-row: span 1;
+        grid-column: span 2;
+    }
+}
+
+@media (max-width: 900px) {
+    .gaming-hero {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 6rem;
+    }
+    .hero-content {
+        padding-right: 0;
+    }
+    .hero-eyebrow {
+        margin: 0 auto 2rem;
+    }
+    .hero-content p {
+        margin: 0 auto 3rem;
+    }
+    .hero-actions {
+        justify-content: center;
+    }
+    .gaming-stats {
+        grid-template-columns: 1fr 1fr;
+    }
+    .bento-grid-cyber {
+        grid-template-columns: 1fr;
+    }
+    .cyber-card.tall {
+        grid-column: span 1;
+    }
+}

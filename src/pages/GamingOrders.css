@@ -1,0 +1,400 @@
+/* GamingOrders.css */
+
+.gaming-orders-page {
+    background-color: var(--gaming-bg);
+    color: var(--gaming-white);
+    min-height: 100vh;
+    font-family: 'Rajdhani', sans-serif;
+}
+
+.mission-journal-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 6rem 4% 8rem;
+}
+
+.journal-header {
+    margin-bottom: 4rem;
+}
+
+.journal-header h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 3.5rem;
+    font-weight: 900;
+    margin-bottom: 1rem;
+    letter-spacing: 0.05em;
+}
+
+.journal-header p {
+    color: var(--gaming-gray);
+    font-size: 1.1rem;
+    letter-spacing: 0.05em;
+}
+
+.empty-deploy-state.no-height {
+    height: auto;
+    padding: 6rem 0;
+}
+
+/* ── MISSION LIST ── */
+.mission-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.mission-card-cyber {
+    background: var(--gaming-panel);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 2px;
+    transition: all 0.3s;
+    overflow: hidden;
+    position: relative;
+}
+
+.mission-card-cyber::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background: rgba(0, 229, 255, 0.3);
+    transition: all 0.3s;
+}
+
+.mission-card-cyber:hover {
+    border-color: rgba(0, 229, 255, 0.3);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    transform: translateX(5px);
+}
+
+.mission-card-cyber:hover::before {
+    background: var(--gaming-cyan);
+    box-shadow: 0 0 15px var(--gaming-cyan);
+}
+
+.mission-card-header {
+    background: rgba(13, 20, 30, 0.6);
+    padding: 1.5rem 2.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(0, 229, 255, 0.1);
+}
+
+.mission-id-block {
+    display: flex;
+    flex-direction: column;
+}
+
+.mission-label {
+    font-size: 0.7rem;
+    color: var(--gaming-gray);
+    letter-spacing: 0.1em;
+    margin-bottom: 0.3rem;
+    font-weight: 700;
+}
+
+.mission-value {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--gaming-white);
+}
+
+.mission-date {
+    font-size: 0.9rem;
+    color: var(--gaming-gray);
+    letter-spacing: 0.05em;
+}
+
+.mission-card-body {
+    padding: 2rem 2.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.mission-info-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.status-group {
+    align-items: flex-end;
+}
+
+.mission-status-badge {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.4rem 1rem;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.status-amber {
+    background: rgba(255, 204, 0, 0.1);
+    color: #ffcc00;
+    border: 1px solid rgba(255, 204, 0, 0.3);
+}
+
+.status-cyan {
+    background: rgba(0, 229, 255, 0.1);
+    color: var(--gaming-cyan);
+    border: 1px solid rgba(0, 229, 255, 0.3);
+}
+
+.status-green {
+    background: rgba(57, 255, 20, 0.1);
+    color: var(--gaming-green);
+    border: 1px solid rgba(57, 255, 20, 0.3);
+}
+
+.status-gray {
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--gaming-gray);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.pulse {
+    animation: pulse-op 1.5s infinite;
+}
+
+@keyframes pulse-op {
+    0%, 100% { opacity: 1; text-shadow: 0 0 10px currentColor; }
+    50% { opacity: 0.5; text-shadow: none; }
+}
+
+.mission-card-footer {
+    padding: 0 2.5rem 1.5rem;
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* ── MODAL ── */
+.cyber-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(9, 14, 23, 0.9);
+    backdrop-filter: blur(10px);
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.cyber-modal-content {
+    background: var(--gaming-bg);
+    border: 1px solid var(--gaming-cyan);
+    width: 1000px;
+    max-width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    position: relative;
+    box-shadow: 0 0 50px rgba(0, 229, 255, 0.2);
+    padding: 3rem;
+}
+
+.cyber-close-btn {
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    background: transparent;
+    border: none;
+    color: var(--gaming-gray);
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.cyber-close-btn:hover {
+    color: #ff3366;
+    text-shadow: 0 0 10px rgba(255, 51, 102, 0.5);
+}
+
+.modal-title-cyber {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--gaming-white);
+    margin-bottom: 0.5rem;
+}
+
+.modal-ref-line {
+    color: var(--gaming-cyan);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.9rem;
+    letter-spacing: 0.1em;
+    margin-bottom: 3rem;
+    display: inline-block;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid rgba(0, 229, 255, 0.2);
+}
+
+.cyber-timeline {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 4rem;
+    padding: 0 2rem;
+}
+
+.timeline-node {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.8rem;
+    color: var(--gaming-gray);
+    opacity: 0.5;
+    transition: all 0.3s;
+}
+
+.timeline-node.active {
+    color: var(--gaming-cyan);
+    opacity: 1;
+}
+
+.timeline-node .node-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.05);
+    border: 2px solid rgba(255,255,255,0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.timeline-node.active .node-icon {
+    background: rgba(0, 229, 255, 0.1);
+    border-color: var(--gaming-cyan);
+    box-shadow: 0 0 15px rgba(0, 229, 255, 0.3);
+}
+
+.timeline-line {
+    flex: 1;
+    height: 2px;
+    background: rgba(255,255,255,0.1);
+    margin: 0 1.5rem;
+    position: relative;
+    top: -15px;
+}
+
+.timeline-line.active {
+    background: var(--gaming-cyan);
+    box-shadow: 0 0 10px var(--gaming-cyan);
+}
+
+.cyber-modal-grid {
+    display: flex;
+    gap: 4rem;
+}
+
+.cyber-modal-items {
+    flex: 3;
+}
+
+.modal-items-list-cyber {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.modal-item-row {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px dashed rgba(255,255,255,0.05);
+}
+
+.modal-item-row img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    background: var(--gaming-panel);
+    border: 1px solid rgba(0, 229, 255, 0.2);
+    padding: 0.3rem;
+}
+
+.modal-item-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.m-name {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.m-qty {
+    font-size: 0.8rem;
+    color: var(--gaming-gray);
+    letter-spacing: 0.1em;
+}
+
+.m-price {
+    font-size: 1.1rem;
+    font-family: 'Orbitron', sans-serif;
+    color: var(--gaming-cyan);
+    font-weight: 700;
+}
+
+.cyber-modal-summary {
+    flex: 2;
+    background: var(--gaming-panel);
+    border: 1px solid rgba(255,255,255,0.05);
+    padding: 2.5rem;
+}
+
+.cyber-addr-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.cyber-addr-info .a-name {
+    font-weight: 700;
+    color: var(--gaming-white);
+    letter-spacing: 0.1em;
+    margin-bottom: 0.5rem;
+}
+
+.cyber-addr-info .a-line {
+    color: var(--gaming-gray);
+    font-size: 0.9rem;
+}
+
+/* Scrollbar customization for modal */
+.cyber-modal-content::-webkit-scrollbar {
+    width: 8px;
+}
+.cyber-modal-content::-webkit-scrollbar-track {
+    background: var(--gaming-bg);
+}
+.cyber-modal-content::-webkit-scrollbar-thumb {
+    background: var(--gaming-cyan-dark);
+}
+.cyber-modal-content::-webkit-scrollbar-thumb:hover {
+    background: var(--gaming-cyan);
+}
+
+@media (max-width: 1024px) {
+    .mission-card-body { flex-direction: column; align-items: flex-start; gap: 1.5rem; }
+    .status-group { align-items: flex-start; }
+    .cyber-modal-grid { flex-direction: column; }
+}
+
+@media (max-width: 768px) {
+    .cyber-timeline { flex-direction: column; align-items: flex-start; gap: 2rem; padding: 0; }
+    .timeline-line { display: none; }
+    .timeline-node { flex-direction: row; }
+}

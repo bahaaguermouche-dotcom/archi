@@ -1,0 +1,282 @@
+/* GamingCheckout.css */
+
+.gaming-checkout-page {
+    background-color: var(--gaming-bg);
+    color: var(--gaming-white);
+    min-height: 100vh;
+    font-family: 'Rajdhani', sans-serif;
+}
+
+.empty-deploy-state {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 0 4%;
+}
+
+.empty-deploy-state h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2rem;
+    color: var(--gaming-cyan);
+    letter-spacing: 0.1em;
+}
+
+.empty-deploy-state p {
+    color: var(--gaming-gray);
+    font-size: 1.1rem;
+    text-align: center;
+    max-width: 500px;
+    margin-bottom: 2rem;
+}
+
+.cyber-icon.large {
+    color: rgba(0, 229, 255, 0.2);
+    margin-bottom: 1rem;
+}
+
+/* ── CHECKOUT CONTAINER ── */
+.cyber-checkout-container {
+    display: flex;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 8rem 4% 4rem;
+    gap: 4rem;
+    position: relative;
+    top: 5vh;
+}
+
+/* ── FORM ── */
+.cyber-checkout-form {
+    flex: 6;
+}
+
+.deploy-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 3rem;
+    margin-top: 2rem;
+}
+
+.cyber-form-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+}
+
+.cyber-form-section {
+    background: var(--gaming-panel);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 2.5rem;
+    border-radius: 2px;
+}
+
+.section-title-cyber {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1rem;
+    letter-spacing: 0.1em;
+    color: var(--gaming-cyan);
+    margin-bottom: 2rem;
+    border-bottom: 1px solid rgba(0, 229, 255, 0.2);
+    padding-bottom: 1rem;
+}
+
+.cyber-input-row {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.cyber-input-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.cyber-input-group.full {
+    width: 100%;
+}
+
+.cyber-input-group label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--gaming-gray);
+    letter-spacing: 0.15em;
+    margin-bottom: 0.5rem;
+}
+
+.cyber-input-group input {
+    background: rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(0, 229, 255, 0.2);
+    padding: 1rem;
+    color: var(--gaming-white);
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 1rem;
+    border-radius: 2px;
+    transition: all 0.3s;
+}
+
+.cyber-input-group input:focus {
+    outline: none;
+    border-color: var(--gaming-cyan);
+    box-shadow: 0 0 10px rgba(0, 229, 255, 0.1);
+}
+
+.cyber-err {
+    color: #ff3366;
+    font-size: 0.7rem;
+    margin-top: 0.5rem;
+    font-family: 'Orbitron', sans-serif;
+}
+
+/* ── SUMMARY PANEL ── */
+.cyber-checkout-summary {
+    flex: 4;
+}
+
+.summary-box-cyber {
+    background: rgba(13, 20, 30, 0.6);
+    border: 1px solid var(--gaming-cyan-dark);
+    padding: 3rem;
+    position: sticky;
+    top: 15vh;
+}
+
+.summary-title-cyber {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.2rem;
+    letter-spacing: 0.1em;
+    color: var(--gaming-white);
+    margin-bottom: 2.5rem;
+    text-align: center;
+    border-bottom: 1px solid rgba(0, 229, 255, 0.2);
+    padding-bottom: 1.5rem;
+}
+
+.cyber-cart-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.cyber-cart-item {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.cyber-item-thumb {
+    width: 60px;
+    height: 60px;
+    position: relative;
+    border: 1px solid rgba(0, 229, 255, 0.2);
+    background: rgba(0, 0, 0, 0.5);
+    padding: 0.5rem;
+}
+
+.cyber-item-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.cyber-item-qty {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background: var(--gaming-cyan);
+    color: var(--gaming-bg);
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.7rem;
+    font-weight: 800;
+}
+
+.cyber-item-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.cyber-item-name {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 700;
+    margin-bottom: 0.3rem;
+}
+
+.cyber-item-price {
+    font-size: 0.9rem;
+    color: var(--gaming-cyan);
+    font-weight: 700;
+}
+
+.cyber-summary-totals {
+    border-top: 1px solid rgba(255,255,255,0.05);
+    padding-top: 2rem;
+    margin-bottom: 3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.cyber-total-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    color: var(--gaming-gray);
+    font-weight: 600;
+    letter-spacing: 0.05em;
+}
+
+.cyber-total-final {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px dashed rgba(0, 229, 255, 0.3);
+}
+
+.cyber-total-final span:first-child {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+    color: var(--gaming-cyan);
+}
+
+.cyber-grand-total {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2rem;
+    font-weight: 900;
+    color: var(--gaming-white);
+    text-shadow: 0 0 10px rgba(0, 229, 255, 0.4);
+}
+
+.cyber-btn.full-width {
+    width: 100%;
+    justify-content: center;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .cyber-checkout-container { flex-direction: column; }
+    .cyber-checkout-form, .cyber-checkout-summary { flex: 1; width: 100%; }
+    .deploy-title { font-size: 2.5rem; }
+}
+
+@media (max-width: 768px) {
+    .cyber-input-row { flex-direction: column; gap: 1.5rem; }
+    .cyber-checkout-container { padding-top: 4rem; }
+}

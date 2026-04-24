@@ -1,0 +1,35 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Fonction pour vérifier si l'utilisateur est l'administrateur
+    function isAdmin() {
+      return request.auth != null && request.auth.token.email == 'bahaaguermouche@gmail.com';
+    }
+
+    // Produits et Catégories : Lecture publique, Écriture réservée à l'admin
+    match /categories/{category} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+    
+    match /products/{product} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Commandes : 
+    // - Création autorisée pour tous (pour permettre le checkout invité)
+    // - Lecture/Modif : Admin ou le propriétaire de la commande
+    match /orders/{order} {
+      allow create: if true;
+      allow read, list: if isAdmin() || (request.auth != null && resource.data.userId == request.auth.uid);
+      allow update, delete: if isAdmin();
+    }
+
+    // Accès complet pour l'admin sur tout le reste
+    match /{document=**} {
+      allow read, write: if isAdmin();
+    }
+  }
+}
